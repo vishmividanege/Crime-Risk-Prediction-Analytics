@@ -1,6 +1,6 @@
+Project Name : *CrimePulse AI – Chicago*
 
-
-Project Name: **AI-Powered Chicago Crime Risk Prediction & Analytics Platform**
+Concept : **AI-Powered Chicago Crime Risk Prediction & Analytics Platform**
 
 **Project Overview:**
 Developed an **end-to-end AI-driven crime risk prediction and analytics platform** to help city planners, law enforcement agencies, and analysts identify high-risk areas in Chicago. The project combines **data preprocessing, machine learning, natural language processing (NLP), and interactive geospatial visualization** into a single, deployable system.
