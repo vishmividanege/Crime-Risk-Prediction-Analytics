@@ -1,4 +1,4 @@
-Project Name : *CrimePulse AI – Chicago*
+Project Name : ***CrimePulse AI – Chicago***
 
 Concept : **AI-Powered Chicago Crime Risk Prediction & Analytics Platform**
 
